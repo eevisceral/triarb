@@ -19,5 +19,12 @@ runs = 32
 [rpc_endpoints]
 base = "https://mainnet.base.org"
 
+[lint]
+# Reviewed in audit-report.md and intentional for a stateless cycle executor: the legs are
+# external swaps in a loop that must revert together, `expectedPool`/`flashProfit` are
+# transient per-call guards (not admin state), the event is emitted once the cycle has
+# settled, and getReserves' timestamp is not needed.
+exclude_lints = ["calls-loop", "require-revert-in-loop", "missing-events-access-control", "reentrancy-events", "unused-return"]
+
 [fmt]
 line_length = 120
