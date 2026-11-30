@@ -1,5 +1,7 @@
 # triarb
 
+[![CI](https://github.com/eevisceral/triarb/actions/workflows/ci.yml/badge.svg)](https://github.com/eevisceral/triarb/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A stateless flash-swap cycle executor and an event-driven searcher for Base, built to answer one question with measurements: does a searcher reading public RPCs find cyclic arbitrage on Base that clears its full cost?
 
 ![forge test on a Base mainnet fork: 19 tests pass, including 4 invariants; searcher: 21 tests pass](docs/tests.png)
@@ -50,7 +52,7 @@ Key design decisions (the full log, with the check behind each, is in [docs/deci
 Prerequisites: [Foundry](https://getfoundry.sh), Node.js 24+, pnpm.
 
 ```sh
-git clone --recurse-submodules <repo-url> && cd triarb
+git clone --recurse-submodules https://github.com/eevisceral/triarb.git && cd triarb
 forge build
 forge test                      # forks Base at block 55,917,000 via https://mainnet.base.org
 

@@ -1,0 +1,5 @@
+# Reviewed false positives: the USDC token address on Base, and Anvil's well-known
+# default dev account #0 key used only against a local fork.
+19f6c9c935190c32adbbc843e6883e8e19050647:searcher/test/validity.test.ts:generic-api-key:13
+19f6c9c935190c32adbbc843e6883e8e19050647:searcher/test/state.test.ts:generic-api-key:8
+19f6c9c935190c32adbbc843e6883e8e19050647:searcher/scripts/fork-e2e.sh:generic-api-key:13
